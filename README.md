@@ -53,7 +53,7 @@ Stuck on a word? Press <kbd>/</kbd> on any page to search the notes, the glossar
 
 ## What's inside
 
-<p align="center"><img src=".github/stats.svg" alt="41 topic pages, 1,229 flashcards, 546 exam questions, 940 glossary terms" width="100%"></p>
+<p align="center"><img src=".github/stats.svg" alt="41 topic pages, 1,229 flashcards, 546 exam questions, 951 glossary terms" width="100%"></p>
 
 <p align="center"><sub>Totals for HL. SL has 29 topic pages, 829 flashcards and 287 exam questions.</sub></p>
 
@@ -72,7 +72,11 @@ Stuck on a word? Press <kbd>/</kbd> on any page to search the notes, the glossar
   </tr>
   <tr>
     <td valign="top"><b>Formulas and diagrams</b><br>All 64 formulas, the exam formula sheet first, with worked examples and a number drill. 59 diagrams drawn to scale.</td>
-    <td valign="top"><b>Glossary and videos</b><br>940 terms with full-mark definitions. Underlined words in the notes show their meaning when you tap them. Over 130 short videos.</td>
+    <td valign="top"><b>Glossary and videos</b><br>951 terms with full-mark definitions. Every glossary word in the notes is underlined and shows its meaning when you tap it. Over 130 short videos.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>Search that finds anything</b><br>One search box covers the notes in both versions, the toolkit, every glossary term, all 546 questions, the practice papers, formulas, diagrams and exam guides. Press <kbd>/</kbd> to open it.</td>
+    <td valign="top"><b>Visual steps</b><br>Processes such as the ten steps of recruitment or the five steps of a decision tree are drawn as numbered steps, and frameworks like SWOT and STEEPLE have an icon for each part.</td>
   </tr>
 </table>
 
