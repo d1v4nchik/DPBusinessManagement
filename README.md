@@ -53,7 +53,7 @@ Stuck on a word? Press <kbd>/</kbd> on any page to search the notes, the glossar
 
 ## What's inside
 
-<p align="center"><img src=".github/stats.svg" alt="41 topic pages, 1,229 flashcards, 438 exam questions, 940 glossary terms" width="100%"></p>
+<p align="center"><img src=".github/stats.svg" alt="41 topic pages, 1,229 flashcards, 546 exam questions, 940 glossary terms" width="100%"></p>
 
 <p align="center"><sub>Totals for HL. SL has 29 topic pages, 829 flashcards and 287 exam questions.</sub></p>
 
@@ -68,7 +68,7 @@ Stuck on a word? Press <kbd>/</kbd> on any page to search the notes, the glossar
   </tr>
   <tr>
     <td valign="top"><b>Exam questions</b><br>Exam-style questions grouped around a case, with model answers and markschemes. Annotate the case yourself before you answer.</td>
-    <td valign="top"><b>Practice papers</b><br>Full Paper 1, Paper 2 and HL Paper 3 practice papers built like the real exams, with a timer and markschemes to mark yourself.</td>
+    <td valign="top"><b>Practice papers</b><br>Twelve full practice papers (four Paper 1, two SL and two HL Paper 2, and four HL Paper 3) built like the real exams, with a timer and markschemes to mark yourself.</td>
   </tr>
   <tr>
     <td valign="top"><b>Formulas and diagrams</b><br>All 64 formulas, the exam formula sheet first, with worked examples and a number drill. 59 diagrams drawn to scale.</td>
