@@ -76,7 +76,7 @@ Stuck on a word? Press <kbd>/</kbd> on any page to search the notes, the glossar
   </tr>
   <tr>
     <td valign="top"><b>Search that finds anything</b><br>One search box covers the notes in both versions, the toolkit, every glossary term, all 546 questions, the practice papers, formulas, diagrams and exam guides. Press <kbd>/</kbd> to open it.</td>
-    <td valign="top"><b>Visual steps</b><br>Processes such as the ten steps of recruitment or the five steps of a decision tree are drawn as numbered steps, and frameworks like SWOT and STEEPLE have an icon for each part.</td>
+    <td valign="top"><b>Visual steps</b><br>Processes such as the ten steps of recruitment or the five steps of a decision tree are drawn as numbered steps. Every section, key term and framework has an icon, and each topic ends by linking it to the four key concepts: change, creativity, ethics and sustainability.</td>
   </tr>
 </table>
 

@@ -5,7 +5,7 @@ name: Offline copy
 on:
   push:
     branches: [main]
-    paths: ["index.html", ".github/workflows/offline.yml"]
+    paths: ["offline.html", ".github/workflows/offline.yml"]
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Make the offline file
-        run: cp index.html ib-bm-notes-offline.html
+        run: cp offline.html ib-bm-notes-offline.html
       - name: Publish it to the "offline" release
         env:
           GH_TOKEN: ${{ github.token }}
