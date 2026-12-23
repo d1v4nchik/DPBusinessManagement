@@ -202,7 +202,7 @@ function drawFlash(st){
   var pct=M.i/M.list.length*100;
   var h=head('Flashcards','<label class="pnum" style="display:flex;gap:5px;align-items:center"><input type="checkbox" id="fl-shuf"'+(M.opt.shuffle?' checked':'')+'> Shuffle</label><label class="pnum" style="display:flex;gap:5px;align-items:center"><input type="checkbox" id="fl-def"'+(M.opt.defFirst?' checked':'')+'> Definition first</label>')+
     '<div class="fl-top"><button type="button" class="fl-prev" id="fl-back"'+(M.i?'':' disabled')+' aria-label="Previous card" title="Previous card">‹</button><div class="prog"><i style="width:'+pct+'%"></i></div><span class="pnum">'+(M.i+1)+' / '+M.list.length+'</span></div>'+
-    '<div class="flip'+(M.flipped?' flipped':'')+'" id="fl-card" tabindex="0" role="button" aria-label="Flip card"><div class="flip-in">'+
+    '<div class="flip'+(M.flipped?' flipped':'')+'" id="fl-card" tabindex="0" role="group" aria-roledescription="flashcard" aria-label="Flashcard. Press Space to flip it"><div class="flip-in">'+
     '<div class="face front"><div class="fmeta"><span>'+esc(c.top.n+' '+c.top.name)+'</span>'+(c.h?'<span class="tagg hl">HL</span>':'')+'<button class="star'+(star(c.i)?' on':'')+'" data-star="1" aria-label="Star this card">★</button></div><div class="ftxt">'+fxp(c,front)+'</div><div class="fhint">Tap or press Space to flip</div></div>'+
     '<div class="face back"><div class="fmeta"><span>'+(M.opt.defFirst?(c.k==='d'?'Term':'Question'):(c.k==='f'?'Formula':(c.k==='d'?'Definition':'Answer')))+'</span><span class="lvlpill lv'+lvl(c.i)+'">'+LVN[lvl(c.i)]+'</span></div><div class="ftxt">'+esc(back)+'</div><div class="fhint">How did you do?</div></div>'+
     '</div></div>'+

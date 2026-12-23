@@ -860,6 +860,11 @@ res.onclick=function(e){var b=e.target.closest('button');if(!b)return;
 window.bmSearch=function(q){open();if(q){inp.value=q;draw()}};
 })();
 
+/* skip link: jumps keyboard users past the top bar to the page they are on */
+(function(){var a=document.createElement('a');a.href='#';a.className='skip-link';a.textContent='Skip to content';
+a.addEventListener('click',function(e){e.preventDefault();var pg=document.querySelector('.page.active'),t=pg&&pg.querySelector('h1,h2');if(t){if(!t.hasAttribute('tabindex'))t.setAttribute('tabindex','-1');t.focus();}else{var m=document.getElementById('mainwrap');m&&m.focus();}});
+function put(){document.body.insertBefore(a,document.body.firstChild)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(put,0)});else setTimeout(put,0);})();
 /* pause button for the moving key terms */
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.co-marq-pp');if(!b)return;var m=b.parentNode,on=!m.classList.contains('stopped');m.classList.toggle('stopped',on);b.setAttribute('aria-pressed',on?'true':'false');try{localStorage.setItem('bmMarqStop',JSON.stringify(on))}catch(_){}});
 /* Gentle motion: cards and figures ease in once as they scroll into view, diagrams draw themselves once.
