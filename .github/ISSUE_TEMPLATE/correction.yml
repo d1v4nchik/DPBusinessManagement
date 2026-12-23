@@ -1,0 +1,24 @@
+name: Correction
+description: Something in the notes is wrong or doesn't match the subject guide.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: The topic number and section, for example 3.7 Cash-flow forecasts.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong?
+      description: Copy the sentence if you can, and say what it should say instead.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: The textbook page or guide section that shows the right version.
