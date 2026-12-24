@@ -15,6 +15,7 @@ The files in this repository are generated from one source file that isn't kept 
 ## Rules for content
 
 - **Use your own words.** Don't copy text from textbooks, IB markschemes, past papers or other revision sites.
+- **No leaked exams.** Don't share, quote or link to leaked exam papers or markschemes.
 - **Follow the subject guide.** Content should match the current IB Business Management guide (first assessment 2024).
 - **Use British spelling**, for example "organisation", "analyse" and "labour".
 - **Keep personal details out.** Don't include your name, school, location or anyone else's details in issues or examples.

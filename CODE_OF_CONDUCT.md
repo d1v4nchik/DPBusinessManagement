@@ -15,6 +15,7 @@ This project is a free revision site for IB Business Management students. Everyo
 - Discriminatory jokes or language
 - Sharing other people's private information
 - Spam or advertising
+- Sharing or linking to leaked exam papers
 - Anything you wouldn't be comfortable showing to a teacher
 
 ## What happens

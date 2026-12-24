@@ -15,6 +15,7 @@ https://github.com/d1v4nchik/DPBusinessManagement/issues/new/choose
 ## Checklist
 
 - [ ] Written in my own words, not copied from a textbook, markscheme, past paper or other site
+- [ ] No leaked exam material
 - [ ] British spelling
 - [ ] No personal details (names, schools or locations)
 - [ ] If it changes how the site looks: checked on a phone and a laptop, in light and dark mode
