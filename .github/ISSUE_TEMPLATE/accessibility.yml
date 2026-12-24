@@ -1,0 +1,29 @@
+name: Accessibility barrier
+description: Something on the site is hard or impossible to use with your device, settings or assistive technology.
+title: "Accessibility: "
+labels: ["accessibility"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      description: For example, Glossary, flashcards, or topic 3.7 Cash-flow forecasts.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What were you trying to do, and what got in the way?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Device and browser (optional)
+      description: For example, iPhone with Safari, or Windows laptop with Chrome.
+  - type: input
+    id: at
+    attributes:
+      label: Assistive technology or settings (optional)
+      description: For example, a screen reader, zoom, keyboard only, high contrast or reduced motion.

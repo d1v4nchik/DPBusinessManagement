@@ -20,8 +20,15 @@ It works on phones and laptops, needs no account, and saves your progress in you
 
 Found a mistake? [Send a correction](https://github.com/d1v4nchik/DPBusinessManagement/issues/new?template=correction.yml) with the topic number. Ideas are welcome as a [suggestion](https://github.com/d1v4nchik/DPBusinessManagement/issues/new?template=suggestion.yml).
 
+## Help and policies
+
+- [Contributing](CONTRIBUTING.md): how to send corrections and ideas
+- [Code of conduct](CODE_OF_CONDUCT.md): how to treat others here
+- [Accessibility](ACCESSIBILITY.md): what the site supports and how to report a barrier
+- [Security policy](SECURITY.md): how to report a security problem privately
+
 ## Notes
 
 These are independent study notes. They are not made by, endorsed by or connected to the International Baccalaureate Organization. Always check against the official subject guide.
 
-© d1v4nchik. All rights reserved. Please share the link rather than copying or reposting the content.
+© d1v4nchik. All rights reserved, see [LICENSE](LICENSE). Please share the link rather than copying or reposting the content.
